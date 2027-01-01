@@ -62,7 +62,7 @@ export const profile = {
     "A curated proof-of-work archive covering over 26 years of electrical control design, PLC/HMI programming, robotic palletizing, marine controls, greenhouse automation, custom F&B vending machines, and on-site commissioning.",
   location: "Singapore",
   languages: ["English", "Myanmar"],
-  email: "your-email@example.com",
+  email: "leominlat@gmail.com",
   linkedin: "https://www.linkedin.com/in/SawTunMinLat",
   linkedinLabel: "linkedin.com/in/SawTunMinLat",
   github: "",
