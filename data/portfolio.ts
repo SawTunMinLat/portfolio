@@ -51,6 +51,8 @@ export type SkillGroup = {
 
 const SUPER_TOMATO_MEDIA = "/media/2026-%20super%20tomato";
 const SUSTENIR_MEDIA = "/media/2025-sustenir";
+const ASTAR_HPL_MEDIA = "/media/2021%20Astar%20HPL%20line";
+const FUJI_PALLETIZER_MEDIA = "/media/2016-%20Fuji%20Palletizing%20robot%20";
 
 export const profile = {
   name: "Saw Tun Min Lat",
@@ -419,6 +421,38 @@ export const projects: ProjectItem[] = [
       "Managed automation delivery for a complete filling line powered by Siemens S7-1500 PLC, Unified HMI, and IPC using TIA Portal V16.",
     role: "Automation Project Manager",
     tags: ["Siemens S7-1500", "Unified HMI", "TIA Portal V16", "IPC"],
+    gallery: [
+      {
+        src: `${ASTAR_HPL_MEDIA}/plc-hmi-liquid-filling.jpg`,
+        alt: "Siemens HMI for the automated liquid filling line",
+        caption: "Liquid filling line HMI",
+      },
+      {
+        src: `${ASTAR_HPL_MEDIA}/machine-filling-gantry.jpg`,
+        alt: "Automated filling line gantry and machinery",
+        caption: "Filling line gantry",
+      },
+      {
+        src: `${ASTAR_HPL_MEDIA}/control-panel-cabinet.jpg`,
+        alt: "Electrical control panel cabinet for the filling line",
+        caption: "Control panel cabinet",
+      },
+      {
+        src: `${ASTAR_HPL_MEDIA}/hmi-tia-portal.jpg`,
+        alt: "Siemens HMI workstation running TIA Portal",
+        caption: "HMI and TIA Portal workstation",
+      },
+      {
+        src: `${ASTAR_HPL_MEDIA}/power-meter-panel.jpg`,
+        alt: "Electrical panel with power meter and protection devices",
+        caption: "Power meter panel",
+      },
+      {
+        src: `${ASTAR_HPL_MEDIA}/servo-drive-panel.jpg`,
+        alt: "Servo drive cabinet with organized cable routing",
+        caption: "Servo drive cabinet",
+      },
+    ],
   },
   {
     id: "2016-fuji-palletizer",
@@ -432,6 +466,38 @@ export const projects: ProjectItem[] = [
       "Served as representative Fuji Palletizing Robot installation engineer in Singapore following factory certification at Fuji Yusoki Kogyo headquarters in Japan.",
     role: "Certified Installation Engineer",
     tags: ["Fuji Ace Robot", "Palletizing", "Commissioning"],
+    gallery: [
+      {
+        src: `${FUJI_PALLETIZER_MEDIA}/IMG_1152.JPG`,
+        alt: "Fuji Ace palletizing robot equipment at the factory",
+        caption: "Fuji Ace palletizing robot",
+      },
+      {
+        src: `${FUJI_PALLETIZER_MEDIA}/IMG_1157.JPG`,
+        alt: "Fuji Ace palletizing robot equipment at the factory",
+        caption: "Fuji Ace palletizing robot",
+      },
+      {
+        src: `${FUJI_PALLETIZER_MEDIA}/IMG_0879.JPG`,
+        alt: "Fuji Ace palletizing robot equipment at the factory",
+        caption: "Fuji Ace palletizing robot",
+      },
+      {
+        src: `${FUJI_PALLETIZER_MEDIA}/IMG_0945.JPG`,
+        alt: "Fuji Ace palletizing robot equipment at the factory",
+        caption: "Fuji Ace palletizing robot",
+      },
+      {
+        src: `${FUJI_PALLETIZER_MEDIA}/IMG_0946.JPG`,
+        alt: "Fuji Ace palletizing robot equipment at the factory",
+        caption: "Fuji Ace palletizing robot",
+      },
+      {
+        src: `${FUJI_PALLETIZER_MEDIA}/IMG_0953.JPG`,
+        alt: "Fuji Ace palletizing robot equipment at the factory",
+        caption: "Fuji Ace palletizing robot",
+      },
+    ],
   },
   {
     id: "2016-kemin-dry-powder",
